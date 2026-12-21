@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: esnako-company-profile
+    runtime: static
+    staticPublishPath: ./
+    pullRequestPreviewsEnabled: true
