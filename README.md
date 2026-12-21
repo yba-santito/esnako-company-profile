@@ -1,32 +1,38 @@
-# Esnako Business Solutions — Company Profile
+# ESINAKO Business Solutions — Company Profile
 
-Static multi-page company profile website for **Esnako Business Solutions**, built with pure HTML, CSS and vanilla JavaScript. No frameworks, no build step, no backend or business logic.
+Static multi-page company profile website for **ESINAKO Business Solutions**, built with pure HTML, CSS and vanilla JavaScript. No frameworks, no build step, no backend or business logic.
 
 ## Pages
 
 | Page | File | Content |
 | --- | --- | --- |
-| Home | `index.html` | Hero, service-area links, contact details strip |
-| Overview | `overview.html` | Company overview, vision, mission, values |
-| Services | `services.html` | Service portfolio: company registration, business documents, compliance administration |
-| Support | `support.html` | SME bookkeeping, marketing & graphic design, internet café & administrative services |
-| Partner | `partner.html` | Guardian Angel Studios reseller partnership and digital services |
-| Clients | `clients.html` | Who we serve and value proposition |
-| Standards | `standards.html` | Service commitment, regulatory boundaries, fees, tender checklist |
-| Contact | `contact.html` | Call to action and contact details |
+| Home | `index.html` | Hero, proof strip, seven service areas, partner feature, process, credentials preview, FAQ preview and CTA |
+| Services | `services.html` | Seven service categories, full service disclosures and Guardian Angel Studios digital services |
+| Partner | `partner.html` | Guardian Angel Studios reseller partnership, ten digital services and enquiry process |
+| About | `overview.html` | Company overview, vision, mission, values, who we serve and approach |
+| Credentials | `standards.html` | Service standards, regulatory boundaries, fees, credentials placeholders and due-diligence checklist |
+| Contact | `contact.html` | Placeholder contact details, demo WhatsApp action, demo enquiry form, upload and payment placeholders |
+| FAQs | `faq.html` | Common questions about services, digital delivery, fees and compliance administration |
+| Privacy Policy | `privacy.html` | Draft policy placeholder for legal review |
+| Terms & Conditions | `terms.html` | Draft terms placeholder for legal review |
+
+Legacy redirects: `support.html` → `services.html`, `clients.html` → `overview.html`.
 
 ## Structure
 
 ```
 .
 ├── index.html
-├── overview.html
 ├── services.html
-├── support.html
 ├── partner.html
-├── clients.html
+├── overview.html
 ├── standards.html
 ├── contact.html
+├── faq.html
+├── privacy.html
+├── terms.html
+├── support.html
+├── clients.html
 ├── css/styles.css
 ├── js/main.js
 ├── assets/img/
@@ -36,22 +42,23 @@ Static multi-page company profile website for **Esnako Business Solutions**, bui
 
 ## Design
 
-Minimalist Swiss International Style applied with the colours from the source company profile PDF:
+Minimal, rule-based layout using the ESINAKO brand palette:
 
-- Navy ink `#10243A`, white `#FFFFFF`, blue-tinted paper `#F2F5F8`
-- Slate secondary text `#526579`, blue accent `#245B80`
-- Gold `#C99A3B` for accent rules and hover borders only (never text)
-- Helvetica Neue / Helvetica / Arial typography
-- 12-column grid, 2px top rules instead of card borders, 1px section dividers
-- No shadows or gradients; 200ms colour-only hover transitions
-- WCAG AA contrast, visible focus states, `prefers-reduced-motion` support, accessible mobile menu
+- Ink `#2B073B`, purple `#4A0A68`, cyan `#08A3E5`, accessible cyan text `#006C93`
+- White `#FFFFFF`, lavender `#F4ECF9`, cyan tint `#E6F6FD` and paper `#FBF8FD`
+- Helvetica Neue / Helvetica / Arial typography with light display headings
+- Flat colour blocks, square corners, top rules and borders instead of shadows or gradients
+- Responsive 12-column grid, mobile navigation and fixed mobile quick-action bar
+- WCAG-oriented contrast, visible focus states, `prefers-reduced-motion` support and accessible menus/forms
 
 ## JavaScript
 
-`js/main.js` only handles the mobile navigation menu:
+`js/main.js` handles frontend preview behaviour only:
 
-- Toggle open/close with `aria-expanded` and `aria-label`
-- Close on link click, `Escape` (returns focus to the button), or desktop breakpoint
+- Mobile navigation toggle with `aria-expanded`, Escape-to-close and breakpoint reset
+- Query-parameter preselection of service and enquiry type on `contact.html`
+- Demo form validation and status messages; nothing is sent, uploaded or stored
+- Demo WhatsApp/feedback buttons and visible placeholder notices; no network calls
 
 ## Local preview
 
@@ -73,4 +80,4 @@ The site is configured as a **Static Site** (no build step):
 
 ## Notes
 
-Contact details are intentional placeholders from the source document (`[Insert contact number]`, `[Insert business email]`, etc.). Before external distribution, replace the bracketed placeholders and add the approved Esnako logo, registration details and any verified company credentials.
+This is a frontend development preview. Contact details, registration numbers, B-BBEE status, CSD details, approved portfolio content, client testimonials, Guardian Angel Studios branding and legal wording are intentional placeholders. Replace them only with approved information before external distribution.

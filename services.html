@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Our Service Portfolio — Esnako Business Solutions</title>
-  <meta name="description" content="A coordinated range of business support services: company registration, business documents and development, and compliance and registration administration.">
-  <meta name="theme-color" content="#10243A">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2310243A'/%3E%3Ctext x='16' y='22' font-family='Helvetica, Arial, sans-serif' font-size='18' fill='%23FFFFFF' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
+  <title>Services | ESINAKO Business Solutions</title>
+  <meta name="description" content="Explore ESINAKO Business Solutions services: company registration, business documentation, compliance and registration, SME bookkeeping, marketing and graphic design, internet café services, and digital and technology solutions.">
+  <meta name="theme-color" content="#2B073B">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/main.js" defer></script>
 </head>
@@ -14,10 +15,9 @@
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Esnako Business Solutions — home">
-        <span class="brand__name">ESNAKO</span>
-        <span class="brand__tagline">Business Solutions</span>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ESINAKO Business Solutions — home">
+        <img src="assets/img/esinako-logo.webp" width="1000" height="394" alt="ESINAKO Business Solutions">
       </a>
 
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
@@ -27,105 +27,329 @@
 
       <nav class="nav" id="site-nav" aria-label="Primary">
         <ul class="nav__list">
-          <li class="nav__item"><a class="nav__link" href="overview.html">Overview</a></li>
+          <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
           <li class="nav__item"><a class="nav__link" href="services.html" aria-current="page">Services</a></li>
-          <li class="nav__item"><a class="nav__link" href="support.html">Support</a></li>
           <li class="nav__item"><a class="nav__link" href="partner.html">Partner</a></li>
-          <li class="nav__item"><a class="nav__link" href="clients.html">Clients</a></li>
-          <li class="nav__item"><a class="nav__link" href="standards.html">Standards</a></li>
+          <li class="nav__item"><a class="nav__link" href="overview.html">About</a></li>
+          <li class="nav__item"><a class="nav__link" href="standards.html">Credentials</a></li>
           <li class="nav__item"><a class="nav__link" href="contact.html">Contact</a></li>
+          <li class="nav__item nav__item--mobile"><a class="button button--small button--block" href="contact.html?type=quote#enquiry">Request a Quote</a></li>
         </ul>
       </nav>
+
+      <a class="button button--small header-cta" href="contact.html?type=quote#enquiry">Request a Quote</a>
     </div>
   </header>
 
   <main id="main">
-    <section class="page band" aria-labelledby="page-title">
-      <div class="grid">
-        <div class="span-12">
-          <h1 class="section-title" id="page-title">Our Service Portfolio</h1>
+    <section class="page-hero">
+      <div class="container page-hero__content">
+        <p class="eyebrow">Our services</p>
+        <h1 class="page-hero__title">Practical support across seven service areas.</h1>
+        <p class="page-hero__lede">From registering a business and preparing documents to ongoing compliance, bookkeeping, marketing and digital capability, ESINAKO Business Solutions brings essential support into one place.</p>
+        <p class="page-hero__tagline">Your Business. Our Support. Sustainable Growth.</p>
+        <div class="hero__actions">
+          <a class="button" href="contact.html?type=quote#enquiry">Request a Quote</a>
+          <a class="button button--outline" href="partner.html">Digital partnership</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Service categories</p>
+          <h2 class="section-title">Choose the support that fits your next step.</h2>
+          <p class="section-lede">Every category has its own enquiry button, which opens the contact form with that service already selected.</p>
         </div>
 
-        <p class="lede span-8">A coordinated range of business support services for organisations at different stages of development.</p>
-
-        <div class="card-grid span-12">
-          <article class="card span-4" id="company-registration">
-            <h2>Company Registration</h2>
-            <p>We assist entrepreneurs and business owners with the administrative steps involved in establishing and formalising a business.</p>
-            <ul class="list">
-              <li>New company registration assistance</li>
-              <li>Private company (Pty) Ltd registration support</li>
-              <li>Business setup and registration documentation</li>
-              <li>Guidance on registration information and supporting documents</li>
+        <div class="service-grid">
+          <article class="service-card" id="company-registration">
+            <div class="service-card__top">
+              <div class="card__icon"><span class="icon icon-company" aria-hidden="true"></span></div>
+            </div>
+            <h3 class="service-card__title">Company Registration</h3>
+            <p class="service-card__text">We assist entrepreneurs and business owners with the administrative steps involved in establishing and formalising a business.</p>
+            <ul class="service-card__tags">
+              <li class="tag">New registrations</li>
+              <li class="tag">Pty (Ltd) support</li>
+              <li class="tag">Business setup</li>
             </ul>
+            <details class="disclosure">
+              <summary>View registration services</summary>
+              <ul class="list">
+                <li>New company registration assistance</li>
+                <li>Private company (Pty) Ltd registration support</li>
+                <li>Business setup and registration documentation</li>
+                <li>Guidance on registration information and supporting documents</li>
+              </ul>
+            </details>
+            <div class="service-card__footer">
+              <a class="button button--small" href="contact.html?service=company-registration&amp;type=quote#enquiry">Request a quote</a>
+            </div>
           </article>
 
-          <article class="card span-4" id="business-documents">
-            <h2>Business Documents &amp; Development</h2>
-            <p>We prepare professional business documents for operations, funding applications, procurement opportunities, partnerships and corporate engagement.</p>
-            <ul class="list">
-              <li>Business plans</li>
-              <li>Business proposals</li>
-              <li>Company profiles</li>
-              <li>Business presentations and supporting documentation</li>
+          <article class="service-card" id="business-documentation">
+            <div class="service-card__top">
+              <div class="card__icon"><span class="icon icon-document" aria-hidden="true"></span></div>
+            </div>
+            <h3 class="service-card__title">Business Documentation</h3>
+            <p class="service-card__text">We prepare professional business documents for operations, funding applications, procurement opportunities, partnerships and corporate engagement.</p>
+            <ul class="service-card__tags">
+              <li class="tag">Business plans</li>
+              <li class="tag">Proposals</li>
+              <li class="tag">Company profiles</li>
             </ul>
+            <details class="disclosure">
+              <summary>View documentation services</summary>
+              <ul class="list">
+                <li>Business plans</li>
+                <li>Business proposals</li>
+                <li>Company profiles</li>
+                <li>Business presentations and supporting documentation</li>
+              </ul>
+            </details>
+            <div class="service-card__footer">
+              <a class="button button--small" href="contact.html?service=business-documentation&amp;type=quote#enquiry">Request a quote</a>
+            </div>
           </article>
 
-          <article class="card span-4" id="compliance">
-            <h2>Compliance &amp; Registration Administration</h2>
-            <p>We assist clients with compliance-related administration and registration processes, subject to the relevant authority's requirements and approval procedures.</p>
-            <ul class="list">
-              <li>Company reinstatement assistance</li>
-              <li>B-BBEE certificate assistance</li>
-              <li>CIDB Grade 1 registration assistance</li>
-              <li>Share certificate preparation</li>
-              <li>COIDA administration assistance (admin fee)</li>
-              <li>SARS representative registration assistance</li>
-              <li>VAT registration</li>
-              <li>CIPC annual returns</li>
-              <li>UIF registration</li>
-              <li>Central Supplier Database (CSD) registration</li>
-              <li>Company amendments</li>
-              <li>Beneficial ownership filing</li>
-              <li>Director amendments</li>
-              <li>CIPC login reset assistance</li>
-              <li>SARS tax return assistance</li>
-              <li>Company address changes</li>
-              <li>PAYE registration and administration</li>
-              <li>Company document retrieval</li>
-              <li>Tax clearance assistance</li>
-              <li>Company name changes</li>
+          <article class="service-card" id="compliance">
+            <div class="service-card__top">
+              <div class="card__icon"><span class="icon icon-shield" aria-hidden="true"></span></div>
+            </div>
+            <h3 class="service-card__title">Compliance &amp; Registration</h3>
+            <p class="service-card__text">We assist clients with compliance-related administration and registration processes, subject to the relevant authority's requirements and approval procedures.</p>
+            <ul class="service-card__tags">
+              <li class="tag">CIPC annual returns</li>
+              <li class="tag">CSD registration</li>
+              <li class="tag">B-BBEE assistance</li>
+              <li class="tag">Tax clearance assistance</li>
             </ul>
+            <details class="disclosure">
+              <summary>View all compliance services</summary>
+              <ul class="list">
+                <li>Company reinstatement assistance</li>
+                <li>B-BBEE certificate assistance</li>
+                <li>CIDB Grade 1 registration assistance</li>
+                <li>Share certificate preparation</li>
+                <li>COIDA administration assistance (admin fee)</li>
+                <li>SARS representative registration assistance</li>
+                <li>VAT registration</li>
+                <li>CIPC annual returns</li>
+                <li>UIF registration</li>
+                <li>Central Supplier Database (CSD) registration</li>
+                <li>Company amendments</li>
+                <li>Beneficial ownership filing</li>
+                <li>Director amendments</li>
+                <li>CIPC login reset assistance</li>
+                <li>SARS tax return assistance</li>
+                <li>Company address changes</li>
+                <li>PAYE registration and administration</li>
+                <li>Company document retrieval</li>
+                <li>Tax clearance assistance</li>
+                <li>Company name changes</li>
+              </ul>
+            </details>
+            <p class="field__hint">Regulatory and statutory fees, where applicable, are separate from service or administration fees. Processing times and outcomes are determined by the relevant authorities.</p>
+            <div class="service-card__footer">
+              <a class="button button--small" href="contact.html?service=compliance&amp;type=quote#enquiry">Request a quote</a>
+            </div>
+          </article>
+
+          <article class="service-card" id="bookkeeping">
+            <div class="service-card__top">
+              <div class="card__icon"><span class="icon icon-bookkeeping" aria-hidden="true"></span></div>
+            </div>
+            <h3 class="service-card__title">SME Bookkeeping</h3>
+            <p class="service-card__text">Affordable bookkeeping support to help SMEs maintain organised financial records and improve day-to-day financial administration.</p>
+            <ul class="service-card__tags">
+              <li class="tag">Monthly support</li>
+              <li class="tag">Invoices &amp; receipts</li>
+              <li class="tag">Basic reporting</li>
+            </ul>
+            <details class="disclosure">
+              <summary>View bookkeeping services</summary>
+              <ul class="list">
+                <li>Income and expense recording</li>
+                <li>Financial record organisation</li>
+                <li>Invoice and receipt management</li>
+                <li>Transaction tracking</li>
+                <li>Monthly bookkeeping support</li>
+                <li>Basic financial reporting</li>
+                <li>Administrative financial support</li>
+              </ul>
+            </details>
+            <div class="service-card__footer">
+              <a class="button button--small" href="contact.html?service=bookkeeping&amp;type=quote#enquiry">Request a quote</a>
+            </div>
+          </article>
+
+          <article class="service-card" id="marketing-design">
+            <div class="service-card__top">
+              <div class="card__icon"><span class="icon icon-design" aria-hidden="true"></span></div>
+            </div>
+            <h3 class="service-card__title">Marketing &amp; Graphic Design</h3>
+            <p class="service-card__text">Creative support to help businesses present a professional identity and communicate effectively with customers.</p>
+            <ul class="service-card__tags">
+              <li class="tag">Logo design</li>
+              <li class="tag">Flyers &amp; posters</li>
+              <li class="tag">Business cards</li>
+            </ul>
+            <details class="disclosure">
+              <summary>View design services</summary>
+              <ul class="list">
+                <li>Logo design</li>
+                <li>Poster and flyer design</li>
+                <li>Business card design</li>
+                <li>Invoice and quotation design</li>
+                <li>Letterhead design</li>
+                <li>Promotional graphics and marketing materials</li>
+                <li>Business branding support</li>
+              </ul>
+            </details>
+            <div class="service-card__footer">
+              <a class="button button--small" href="contact.html?service=marketing-design&amp;type=quote#enquiry">Request a quote</a>
+            </div>
+          </article>
+
+          <article class="service-card" id="internet-cafe">
+            <div class="service-card__top">
+              <div class="card__icon"><span class="icon icon-cafe" aria-hidden="true"></span></div>
+            </div>
+            <h3 class="service-card__title">Internet Café Services</h3>
+            <p class="service-card__text">Convenient computer-based services for individuals, entrepreneurs, students and organisations.</p>
+            <ul class="service-card__tags">
+              <li class="tag">Printing &amp; scanning</li>
+              <li class="tag">CV typing</li>
+              <li class="tag">Online applications</li>
+            </ul>
+            <details class="disclosure">
+              <summary>View internet café services</summary>
+              <ul class="list">
+                <li>Internet access</li>
+                <li>Printing, photocopying and scanning</li>
+                <li>Document typing, editing and formatting</li>
+                <li>CV development and typing</li>
+                <li>Online applications assistance</li>
+                <li>Email setup and general computer assistance</li>
+                <li>Online form completion assistance</li>
+                <li>Business document printing</li>
+              </ul>
+            </details>
+            <div class="service-card__footer">
+              <a class="button button--small" href="contact.html?service=internet-cafe&amp;type=quote#enquiry">Request a quote</a>
+            </div>
+          </article>
+
+          <article class="service-card service-card--partner" id="digital-services">
+            <div class="service-card__partner-layout">
+              <div>
+                <div class="service-card__top">
+                  <h3 class="service-card__title">Digital &amp; Technology Solutions</h3>
+                  <span class="badge">Delivered by Guardian Angel Studios</span>
+                </div>
+                <p class="service-card__text">Through our reseller partnership with Guardian Angel Studios, clients can access specialist digital and technology services that complement ESINAKO's business support offering.</p>
+                <p class="service-card__text">ESINAKO Business Solutions is the first point of contact and coordinates the introduction. Guardian Angel Studios manages technical consultation, project scoping, quotations, development and delivery.</p>
+              </div>
+              <ul class="service-card__tags">
+                <li class="tag">Website design &amp; development</li>
+                <li class="tag">Custom software development</li>
+                <li class="tag">Mobile applications</li>
+                <li class="tag">E-commerce solutions</li>
+                <li class="tag">Artificial intelligence</li>
+                <li class="tag">Cybersecurity</li>
+                <li class="tag">Cloud &amp; managed IT</li>
+                <li class="tag">Business process automation</li>
+                <li class="tag">System integration</li>
+                <li class="tag">Digital transformation consulting</li>
+              </ul>
+            </div>
+            <div class="service-card__footer">
+              <a class="button button--small" href="contact.html?service=digital-services&amp;type=quote#enquiry">Request a quote</a>
+              <a class="button button--small button--outline" href="partner.html#digital-services">View digital services</a>
+            </div>
           </article>
         </div>
 
-        <p class="small span-12">Regulatory and statutory fees, where applicable, are separate from service or administration fees. Processing times and outcomes are determined by the relevant authorities.</p>
+        <div class="notice notice--spaced">
+          <span class="icon icon-check" aria-hidden="true"></span>
+          <span><strong>A single point of access.</strong> From business formation and administration to bookkeeping, creative services and digital capability, ESINAKO Business Solutions aims to make essential support easier to access.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-band__inner">
+        <div class="cta-band__content">
+          <p class="eyebrow">Not sure where to start?</p>
+          <h2 class="cta-band__title">Tell us what you need.</h2>
+          <p class="cta-band__text">Share a few details about your business and the support you are looking for, and we'll help you identify the next step.</p>
+          <p class="cta-band__tagline">Your Business. Our Support. Sustainable Growth.</p>
+        </div>
+        <div class="cta-band__actions">
+          <a class="button button--light" href="contact.html?type=quote#enquiry">Request a Quote</a>
+          <a class="button button--ghost" href="contact.html">Contact Us</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="grid grid--footer">
-      <div class="span-4">
-        <p class="brand__name">ESNAKO</p>
-        <p class="brand__tagline">Business Solutions</p>
-        <p class="footer__text">Your Business. Our Expertise. Your Growth.</p>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="footer-logo" href="index.html" aria-label="ESINAKO Business Solutions — home">
+            <img src="assets/img/esinako-logo.webp" width="1000" height="394" alt="ESINAKO Business Solutions">
+          </a>
+          <p class="footer-tagline">Your Business. Our Support. Sustainable Growth.</p>
+          <p class="footer-text">Practical business support for entrepreneurs, SMEs, established organisations and individual clients.</p>
+        </div>
+        <div>
+          <h2 class="footer-title">Services</h2>
+          <ul class="footer-links">
+            <li><a href="services.html#company-registration">Company Registration</a></li>
+            <li><a href="services.html#business-documentation">Business Documentation</a></li>
+            <li><a href="services.html#compliance">Compliance &amp; Registration</a></li>
+            <li><a href="services.html#bookkeeping">SME Bookkeeping</a></li>
+            <li><a href="services.html#marketing-design">Marketing &amp; Design</a></li>
+            <li><a href="services.html#internet-cafe">Internet Café Services</a></li>
+            <li><a href="partner.html#digital-services">Digital &amp; Technology</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-title">Company</h2>
+          <ul class="footer-links">
+            <li><a href="overview.html">About ESINAKO</a></li>
+            <li><a href="partner.html">Guardian Angel Studios</a></li>
+            <li><a href="standards.html">Credentials &amp; Standards</a></li>
+            <li><a href="faq.html">FAQs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-title">Contact</h2>
+          <ul class="footer-contact">
+            <li><span class="icon icon-phone" aria-hidden="true"></span><span>Telephone <span class="placeholder-chip placeholder-chip--light">To be supplied</span></span></li>
+            <li><span class="icon icon-whatsapp" aria-hidden="true"></span><span>WhatsApp <span class="placeholder-chip placeholder-chip--light">To be supplied</span></span></li>
+            <li><span class="icon icon-mail" aria-hidden="true"></span><span>Email <span class="placeholder-chip placeholder-chip--light">To be supplied</span></span></li>
+            <li><span class="icon icon-pin" aria-hidden="true"></span><span>Address <span class="placeholder-chip placeholder-chip--light">To be supplied</span></span></li>
+          </ul>
+        </div>
       </div>
-
-      <div class="span-4">
-        <h2 class="footer__title">Digital Solutions Reseller Partner</h2>
-        <p class="footer__text">Guardian Angel Studios</p>
-        <ul class="link-list" role="list">
-          <li><a class="link" href="https://guardianangelstudios.co.za" target="_blank" rel="noopener noreferrer">guardianangelstudios.co.za</a></li>
-          <li><a class="link" href="mailto:info@guardianangelstudios.co.za">info@guardianangelstudios.co.za</a></li>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ESINAKO Business Solutions. All rights reserved.</p>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
         </ul>
-      </div>
-
-      <div class="span-4">
-        <h2 class="footer__title">Company Profile</h2>
-        <p class="footer__note">Before external distribution, replace all bracketed contact placeholders and add the approved Esnako logo, registration details and any verified company credentials.</p>
       </div>
     </div>
   </footer>
+
+  <nav class="mobile-bar" aria-label="Quick actions">
+    <a class="mobile-bar__link mobile-bar__link--primary" href="contact.html?type=quote#enquiry">Request a Quote</a>
+    <a class="mobile-bar__link" href="contact.html#whatsapp"><span class="icon icon-whatsapp" aria-hidden="true"></span>WhatsApp</a>
+  </nav>
 </body>
 </html>
