@@ -352,12 +352,32 @@ button:focus-visible {
 }
 
 .tag {
+  display: inline-block;
   padding: 0.4rem 0.7rem;
   border: 1px solid var(--rule);
   color: var(--muted, var(--slate));
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  text-decoration: none;
+  transition: color 200ms ease, border-color 200ms ease;
+}
+
+.tag:hover {
+  color: var(--blue);
+  border-color: var(--blue);
+}
+
+.lede-link {
+  color: var(--blue);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  transition: color 200ms ease;
+}
+
+.lede-link:hover {
+  color: var(--ink);
 }
 
 .actions {
@@ -829,7 +849,9 @@ button:focus-visible {
   .nav-toggle__bar,
   .button,
   .card,
-  .link {
+  .link,
+  .tag,
+  .lede-link {
     transition: none;
   }
 }
